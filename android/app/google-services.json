@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "526937775288",
+    "project_id": "gsi122bagir",
+    "storage_bucket": "gsi122bagir.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526937775288:android:0d93d2086da185e019284d",
+        "android_client_info": {
+          "package_name": "com.example.prok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCUioupKBXKU_-ypuhZtvg7X4bP-cSQOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
